@@ -9,7 +9,7 @@ import '../utils/money.dart';
 import '../widgets/design_a.dart';
 import '../widgets/form_fields.dart';
 
-/// Lets the student choose how much to save each month, with PocketFlow's
+/// Lets the student choose how much to save each month, with SemSaver's
 /// suggestion and a warning when the amount is not reasonable.
 Future<void> showSavingsTargetSheet(BuildContext context, AutoBudgetResult result) {
   return showAppSheet<void>(

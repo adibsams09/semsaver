@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 
-/// Central colour palette for PocketFlow — dark "D" theme (21/12/2026),
+/// Central colour palette for SemSaver — dark "D" theme (21/12/2026),
 /// made darker with the refined design (Phase C1, 25/12/2026).
 ///
 /// Inspired by the Figma Community file "Expensify – Budget Tracker App":

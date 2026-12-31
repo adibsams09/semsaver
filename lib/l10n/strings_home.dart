@@ -21,7 +21,7 @@ mixin _HomeStrings on _StringsBase {
 
   // ---- States ----
   String couldNotRefresh(String error) => _t('Could not refresh: $error', 'Tidak dapat dikemas kini: $error');
-  String get setupTitle => _t('Set up PocketFlow in 3 steps', 'Sediakan PocketFlow dalam 3 langkah');
+  String get setupTitle => _t('Set up SemSaver in 3 steps', 'Sediakan SemSaver dalam 3 langkah');
   String get setupSubtitle => _t(
         'Allowance, semester and a suggested budget. About 1 minute.',
         'Elaun, semester dan cadangan bajet. Lebih kurang 1 minit.',

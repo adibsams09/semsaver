@@ -67,7 +67,7 @@ mixin _MoneyStrings on _StringsBase {
   String get once => _t('Once', 'Sekali');
   String get everyWeek => _t('Every week', 'Setiap minggu');
   String get everyMonth => _t('Every month', 'Setiap bulan');
-  String get recurringAutoInfo => _t('PocketFlow records it automatically on each date. Manage it under Profile → Recurring transactions.', 'PocketFlow merekodnya secara automatik pada setiap tarikh. Urus di Profil → Transaksi berulang.');
+  String get recurringAutoInfo => _t('SemSaver records it automatically on each date. Manage it under Profile → Recurring transactions.', 'SemSaver merekodnya secara automatik pada setiap tarikh. Urus di Profil → Transaksi berulang.');
   String get addNoteOptional => _t('Add a note (optional)', 'Tambah nota (pilihan)');
   String get saveChanges => _t('Save changes', 'Simpan perubahan');
   String get saveTransaction => _t('Save transaction', 'Simpan transaksi');

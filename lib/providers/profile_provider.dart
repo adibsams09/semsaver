@@ -77,7 +77,7 @@ class ProfileProvider extends ChangeNotifier {
       _photoPath = path;
       notifyListeners();
     } catch (e) {
-      debugPrint('[PocketFlow] Profile photo not loaded: $e');
+      debugPrint('[SemSaver] Profile photo not loaded: $e');
     }
   }
 

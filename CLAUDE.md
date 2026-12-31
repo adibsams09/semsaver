@@ -1,13 +1,13 @@
-# CLAUDE.md — PocketFlow (FYP, UPSI)
+# CLAUDE.md — SemSaver (FYP, UPSI)
 
 Persistent instructions for any AI assistant working on this project.
 
 ## Project
 - FYP: *Design and Development of a Personal Financial Budget Management and Tracking Application*
   for **university students in Malaysia** (not only UPSI).
-- App name: **PocketFlow** (renamed from MyBudget 21/12/2026 with approval; do not rename again without approval).
+- App name: **SemSaver** (MyBudget → PocketFlow 21/12/2026 → SemSaver 30/12/2026; do not rename again without approval).
   Package/applicationId stay `mybudget_flutter` / `com.example.mybudget_flutter` (do not change).
-- Design: dark theme D (DM Sans + Syne in `assets/fonts/`), logo = gold-orange P with teal flow (`PocketFlowLogo`).
+- Design: dark theme D (DM Sans + Syne in `assets/fonts/`), logo = coin going into a graduation cap on a wallet, on a gold tile (`SemSaverLogo`).
 - Stack: Flutter + Dart, Supabase (Auth + PostgreSQL), Provider. Android first. Currency RM.
 - App UI language: **English + Bahasa Melayu** (bilingual since 21/12/2026). Explanations to the developer: **Bahasa Melayu**, beginner-friendly.
 - UI text goes through the hand-written dictionary in `lib/l10n/` (`context.s.key` in widgets, `S.current.key` elsewhere);

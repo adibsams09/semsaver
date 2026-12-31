@@ -1,4 +1,4 @@
-# PocketFlow
+# SemSaver
 
 A personal budget management and tracking app for **university students in Malaysia**.
 Final Year Project — Universiti Pendidikan Sultan Idris (UPSI).

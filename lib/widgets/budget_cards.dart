@@ -43,7 +43,7 @@ const _amount = TextStyle(
   fontFeatures: AppText.tabular,
 );
 
-/// Small "Auto" label: the amount is kept up to date by PocketFlow.
+/// Small "Auto" label: the amount is kept up to date by SemSaver.
 class AutoChip extends StatelessWidget {
   const AutoChip({super.key});
 

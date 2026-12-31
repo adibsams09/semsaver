@@ -1,6 +1,6 @@
 # Panduan bina APK untuk responden UAT
 
-Panduan ini untuk pembangun (anda). Ia menerangkan cara membina fail APK PocketFlow,
+Panduan ini untuk pembangun (anda). Ia menerangkan cara membina fail APK SemSaver,
 menyemak bahawa tiada kunci rahsia di dalamnya, dan menghantarnya kepada responden UAT.
 
 > Ringkas: `flutter build apk --release --dart-define-from-file=env.json`
@@ -102,15 +102,15 @@ Ini memadai untuk UAT (pasang terus, bukan Google Play). Dua perkara perlu tahu:
 ## 4. Hantar kepada responden
 
 1. Muat naik `app-release.apk` ke Google Drive (atau hantar terus melalui WhatsApp/Telegram).
-   Namakan semula, contohnya `PocketFlow-1.0.1.apk`, supaya versi jelas.
+   Namakan semula, contohnya `SemSaver-1.0.1.apk`, supaya versi jelas.
 2. Arahan kepada responden (boleh salin):
 
-   > 1. Muat turun fail `PocketFlow-x.x.x.apk`.
+   > 1. Muat turun fail `SemSaver-x.x.x.apk`.
    > 2. Buka fail itu. Jika diminta, benarkan **"Install unknown apps"** untuk aplikasi yang
    >    digunakan untuk membuka fail (contohnya Drive atau Files).
    > 3. Jika Google Play Protect memaparkan amaran, pilih **More details → Install anyway**.
    >    Amaran ini biasa bagi aplikasi yang tidak dimuat turun dari Play Store.
-   > 4. Buka PocketFlow, pilih **Create student account**, dan ikut langkah Setup.
+   > 4. Buka SemSaver, pilih **Create student account**, dan ikut langkah Setup.
    > 5. Benarkan notifikasi jika ditanya (boleh ditukar kemudian dalam Profile).
 
 3. Jangan kongsi `env.json`, kata laluan Supabase atau akses dashboard dengan responden.

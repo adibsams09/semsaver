@@ -9,7 +9,7 @@ mixin _AllowanceStrings on _StringsBase {
   String get allowanceSaved => _t('Allowance saved.', 'Elaun disimpan.');
   String get editAllowance => _t('Edit allowance', 'Edit elaun');
   String get setUpAllowance => _t('Set up allowance', 'Tetapkan elaun');
-  String get allowanceFormInfo => _t('Tell us how much you received and when the next allowance arrives. PocketFlow will work out how much you can safely spend each day.', 'Beritahu kami berapa yang anda terima dan bila elaun seterusnya masuk. PocketFlow akan mengira berapa yang selamat dibelanjakan setiap hari.');
+  String get allowanceFormInfo => _t('Tell us how much you received and when the next allowance arrives. SemSaver will work out how much you can safely spend each day.', 'Beritahu kami berapa yang anda terima dan bila elaun seterusnya masuk. SemSaver akan mengira berapa yang selamat dibelanjakan setiap hari.');
   String get allowanceSource => _t('Allowance source', 'Sumber elaun');
   String get selectSource => _t('Select source', 'Pilih sumber');
   String get chooseSource => _t('Please choose the source.', 'Sila pilih sumber.');

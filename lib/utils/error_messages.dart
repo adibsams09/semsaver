@@ -54,13 +54,13 @@ String friendlyErrorMessage(Object error) {
   if (error is UnreadablePhotoException) return S.current.errPhoto;
 
   if (error is StorageException) {
-    debugPrint('[PocketFlow] Storage error ${error.statusCode}: ${error.message}');
+    debugPrint('[SemSaver] Storage error ${error.statusCode}: ${error.message}');
     return text.contains('bucket not found') ? S.current.errDatabaseUpdate : S.current.errLoadSave;
   }
 
   if (error is PostgrestException) {
     // Full details for the developer (shown in the `flutter run` terminal).
-    debugPrint('[PocketFlow] Database error ${error.code}: ${error.message}');
+    debugPrint('[SemSaver] Database error ${error.code}: ${error.message}');
     if (isMissingSchemaError(error)) {
       return S.current.errDatabaseUpdate;
     }

@@ -13,7 +13,7 @@ part 'strings_allowance.dart';
 part 'strings_semester.dart';
 part 'strings_system.dart';
 
-/// PocketFlow's own dictionary (English + Bahasa Melayu).
+/// SemSaver's own dictionary (English + Bahasa Melayu).
 ///
 /// Every text has its English and Malay version side by side, for example
 ///   String get cancel => _t('Cancel', 'Batal');
@@ -45,7 +45,7 @@ class S extends _StringsBase with _CommonStrings, _AuthStrings, _HomeStrings, _M
   static S current = en;
 
   /// The dictionary for [context]. Falls back to [current] when the widget
-  /// is shown without PocketFlow's localizations (e.g. in small tests).
+  /// is shown without SemSaver's localizations (e.g. in small tests).
   static S of(BuildContext context) => Localizations.of<S>(context, S) ?? current;
 
   static const LocalizationsDelegate<S> delegate = _SDelegate();

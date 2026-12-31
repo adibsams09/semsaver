@@ -11,7 +11,7 @@ class MonthlyBudget {
   final String? categoryId;
   final int limitCents;
 
-  /// Phase 5.1: true = amount calculated and kept up to date by PocketFlow;
+  /// Phase 5.1: true = amount calculated and kept up to date by SemSaver;
   /// false = set or edited by the student.
   final bool isAuto;
 

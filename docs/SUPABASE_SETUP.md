@@ -1,4 +1,4 @@
-# Panduan Persediaan Supabase — PocketFlow
+# Panduan Persediaan Supabase — SemSaver
 
 Ikut langkah ini **sekali sahaja** untuk menyambungkan aplikasi kepada Supabase.
 Nama menu dalam dashboard Supabase mungkin berbeza sedikit mengikut versi.
@@ -59,7 +59,7 @@ Jalankan `supabase/migrations/0006_auto_budget.sql` dengan cara yang sama (**sal
 ### 2g. Migration 0007 (Fasa 5.2: sasaran simpanan bulanan)
 
 Jalankan `supabase/migrations/0007_monthly_savings_target.sql` dengan cara yang sama (**salin ISI fail**). Skrip
-menambah `profiles.monthly_savings_target` (kosong = ikut cadangan PocketFlow). Tiada data dipadam. Sekali sahaja.
+menambah `profiles.monthly_savings_target` (kosong = ikut cadangan SemSaver). Tiada data dipadam. Sekali sahaja.
 
 ### 2h. Migration 0008 (Fasa 5.3: bil bulanan dalam semester plan)
 
@@ -140,7 +140,7 @@ oleh skrin *Forgot password* dalam aplikasi tidak dihantar.
 
 ## 5. Jalankan aplikasi
 
-- **VS Code:** pilih konfigurasi **PocketFlow** dalam panel *Run and Debug*, kemudian tekan F5.
+- **VS Code:** pilih konfigurasi **SemSaver** dalam panel *Run and Debug*, kemudian tekan F5.
 - **Terminal:**
 
   ```bash

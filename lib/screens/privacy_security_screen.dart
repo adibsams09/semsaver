@@ -24,7 +24,7 @@ String _authMessage(Object e) {
   return friendlyErrorMessage(e);
 }
 
-/// Profile > Privacy & security (Phase 6): what PocketFlow stores, change
+/// Profile > Privacy & security (Phase 6): what SemSaver stores, change
 /// password, delete account.
 class PrivacySecurityScreen extends StatelessWidget {
   const PrivacySecurityScreen({super.key});

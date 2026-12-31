@@ -413,7 +413,7 @@ void showAppSnackBarOn(
         behavior: SnackBarBehavior.floating,
         backgroundColor: isError ? AppColors.red : AppColors.surfaceHigh,
         // Since Flutter 3.38 a snack bar with an action (such as "Undo")
-        // stays until tapped. PocketFlow messages always close by themselves;
+        // stays until tapped. SemSaver messages always close by themselves;
         // ones with an action stay a little longer so there is time to tap.
         persist: false,
         duration: Duration(seconds: actionLabel == null ? 4 : 6),

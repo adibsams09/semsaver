@@ -21,7 +21,7 @@ import 'package:mybudget_flutter/utils/money.dart';
 import 'package:mybudget_flutter/widgets/dashboard/semester_ring_hero.dart';
 import 'package:mybudget_flutter/widgets/design_a.dart';
 import 'package:mybudget_flutter/widgets/form_fields.dart';
-import 'package:mybudget_flutter/widgets/pocketflow_logo.dart';
+import 'package:mybudget_flutter/widgets/semsaver_logo.dart';
 import 'package:provider/provider.dart';
 
 // Phase C1 (25/12/2026): darker colours, buttons, new logo and Home with the
@@ -240,7 +240,7 @@ void main() {
 
   testWidgets('new user sees the logo and the Start button', (tester) async {
     await pumpHome(tester, homeData(empty: true), language: AppLanguage.ms);
-    expect(find.byType(PocketFlowLogo), findsOneWidget);
+    expect(find.byType(SemSaverLogo), findsOneWidget);
     expect(find.text('Mula'), findsOneWidget);
     expect(find.byType(SemesterRingHero), findsNothing);
     expect(find.text('Cipta pelan semester'), findsNothing); // the setup covers it

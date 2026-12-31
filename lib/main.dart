@@ -12,6 +12,7 @@ import 'screens/auth_gate.dart';
 import 'services/local_notification_service.dart';
 import 'theme/app_colors.dart';
 import 'theme/app_theme.dart';
+import 'widgets/meta_credit.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -39,19 +40,19 @@ Future<void> main() async {
         ChangeNotifierProvider(create: (_) => ProfileProvider()),
         ChangeNotifierProvider(create: (_) => DashboardProvider()),
       ],
-      child: const PocketFlowApp(),
+      child: const SemSaverApp(),
     ),
   );
 }
 
-class PocketFlowApp extends StatelessWidget {
-  const PocketFlowApp({super.key});
+class SemSaverApp extends StatelessWidget {
+  const SemSaverApp({super.key});
 
   @override
   Widget build(BuildContext context) {
     final language = context.watch<LanguageProvider>();
     return MaterialApp(
-      title: 'PocketFlow',
+      title: 'SemSaver',
       debugShowCheckedModeBanner: false,
       theme: buildAppTheme(),
       // English + Bahasa Melayu. Material widgets (date picker, buttons)
@@ -64,6 +65,8 @@ class PocketFlowApp extends StatelessWidget {
         GlobalWidgetsLocalizations.delegate,
         GlobalCupertinoLocalizations.delegate,
       ],
+      // "Powered by META" under every screen.
+      builder: (context, child) => MetaCreditFrame(child: child ?? const SizedBox.shrink()),
       home: const AuthGate(),
     );
   }
@@ -97,7 +100,7 @@ class _ConfigMissingApp extends StatelessWidget {
                 Text(
                   'Create env.json from env.example.json, then run the app with:\n\n'
                   'flutter run --dart-define-from-file=env.json\n\n'
-                  'In VS Code, use the "PocketFlow" launch configuration.',
+                  'In VS Code, use the "SemSaver" launch configuration.',
                   style: TextStyle(fontSize: 14, color: AppColors.gray700, height: 1.5),
                 ),
               ],

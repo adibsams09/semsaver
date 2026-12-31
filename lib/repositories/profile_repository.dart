@@ -70,7 +70,7 @@ class ProfileRepository {
   }
 
   /// Auto budget switch and monthly savings target (migrations 0006/0007).
-  /// A null target means "follow PocketFlow's suggestion".
+  /// A null target means "follow SemSaver's suggestion".
   Future<({bool autoBudget, int? savingsTargetCents})> fetchBudgetSettings() async {
     final user = _client.auth.currentUser;
     if (user == null) return (autoBudget: false, savingsTargetCents: null);

@@ -1,6 +1,6 @@
 import 'app_strings.dart';
 
-/// Names of PocketFlow's built-in categories in English and Bahasa Melayu.
+/// Names of SemSaver's built-in categories in English and Bahasa Melayu.
 ///
 /// The database keeps one name per built-in category (English, from
 /// migrations 0001/0003). The app shows the name in the chosen language

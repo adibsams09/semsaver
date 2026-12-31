@@ -17,7 +17,7 @@ mixin _BudgetStrings on _StringsBase {
   String get allBudgetsAutoAgain => _t('All budgets this month are automatic again.', 'Semua bajet bulan ini kembali automatik.');
   String get overallLimit => _t('Overall limit', 'Had keseluruhan');
   String get setMonthlyLimitTitle => _t('Set a monthly spending limit', 'Tetapkan had perbelanjaan bulanan');
-  String get warnsAt80 => _t('PocketFlow warns you at 80%, at 100% and when you go over.', 'PocketFlow memberi amaran pada 80%, 100% dan apabila anda terlebih.');
+  String get warnsAt80 => _t('SemSaver warns you at 80%, at 100% and when you go over.', 'SemSaver memberi amaran pada 80%, 100% dan apabila anda terlebih.');
   String get setMonthlyLimit => _t('Set monthly limit', 'Tetapkan had bulanan');
   String get copyBudgetsLastMonth => _t('Copy budgets from last month', 'Salin bajet dari bulan lepas');
   String get noCategoryBudgets => _t('No category budgets yet', 'Belum ada bajet kategori');
@@ -38,7 +38,7 @@ mixin _BudgetStrings on _StringsBase {
   String amountOfLimitShort(String spent, String limit) => _t('$spent of $limit', '$spent daripada $limit');
   String todayMarkerHint(int percent) => _t('White line = today, $percent% of the month', 'Garis putih = hari ini, $percent% bulan ini');
   String get categoryBudgetsTitle => _t('Category budgets', 'Bajet kategori');
-  String get autoUpdatedMonthly => _t('Updated by PocketFlow every month', 'Dikemas kini PocketFlow setiap bulan');
+  String get autoUpdatedMonthly => _t('Updated by SemSaver every month', 'Dikemas kini SemSaver setiap bulan');
   String get autoIsOff => _t('Off', 'Dimatikan');
   String get moneyThisMonth => _t('Money this month', 'Wang bulan ini');
   String get toSpend => _t('To spend', 'Untuk belanja');
@@ -48,7 +48,7 @@ mixin _BudgetStrings on _StringsBase {
   String get autoBadge => _t('Auto', 'Auto');
   String get automaticBudget => _t('Automatic budget', 'Bajet automatik');
   String get autoBudgetFrom => _t('From your allowance, semester plan and savings goals. Updated every month.', 'Daripada elaun, pelan semester dan matlamat simpanan anda. Dikemas kini setiap bulan.');
-  String get addAllowanceForBudget => _t('Add your allowance or semester plan so PocketFlow can set your budget.', 'Tambah elaun atau pelan semester supaya PocketFlow boleh menetapkan bajet anda.');
+  String get addAllowanceForBudget => _t('Add your allowance or semester plan so SemSaver can set your budget.', 'Tambah elaun atau pelan semester supaya SemSaver boleh menetapkan bajet anda.');
   String get commitmentsUseAll => _t('Your commitments use all of your money this month, so no budget could be set. Check your allowance and semester plan.', 'Komitmen anda menggunakan semua wang bulan ini, jadi tiada bajet dapat ditetapkan. Semak elaun dan pelan semester anda.');
   String get allowancePerMonth => _t('Allowance (per month)', 'Elaun (sebulan)');
   String get semesterPlanPerMonth =>
@@ -57,7 +57,7 @@ mixin _BudgetStrings on _StringsBase {
   String get savingsForGoals => _t('Savings (for your goals)', 'Simpanan (untuk matlamat anda)');
   String get savingsYourTarget => _t('Savings (your target)', 'Simpanan (sasaran anda)');
   String get savingsSuggested => _t('Savings (suggested)', 'Simpanan (dicadangkan)');
-  String goalsCapped(String amount) => _t('Your goals need $amount a month. PocketFlow set aside half of your money so you still have a budget. Consider a later target date.', 'Matlamat anda memerlukan $amount sebulan. PocketFlow mengasingkan separuh wang anda supaya anda masih ada bajet. Pertimbangkan tarikh sasaran yang lebih lewat.');
+  String goalsCapped(String amount) => _t('Your goals need $amount a month. SemSaver set aside half of your money so you still have a budget. Consider a later target date.', 'Matlamat anda memerlukan $amount sebulan. SemSaver mengasingkan separuh wang anda supaya anda masih ada bajet. Pertimbangkan tarikh sasaran yang lebih lewat.');
   String get budgetForSpending => _t('Budget for spending', 'Bajet untuk belanja');
   String get overallLimitExplained => _t('This is your overall limit for the month. Category limits are optional: add one yourself only for categories you want to watch.', 'Ini had keseluruhan anda untuk bulan ini. Had kategori adalah pilihan: tambah sendiri hanya untuk kategori yang anda mahu pantau.');
   String resetAllToAuto(int n) => _t('Reset all to automatic ($n set by you)', 'Kembalikan semua kepada automatik ($n ditetapkan oleh anda)');
@@ -65,7 +65,7 @@ mixin _BudgetStrings on _StringsBase {
   // ---- budget_form_sheet.dart ----
   String get newCategoryBudget => _t('New category budget', 'Bajet kategori baharu');
   String get budgetIsAutoInfo => _t('This amount is set automatically from your allowance, semester plan and savings goals. If you save a different amount, it becomes your own and is no longer updated automatically.', 'Jumlah ini ditetapkan secara automatik daripada elaun, pelan semester dan matlamat simpanan anda. Jika anda simpan jumlah lain, ia menjadi milik anda dan tidak lagi dikemas kini secara automatik.');
-  String get budgetIsManualInfo => _t('You set this amount yourself, so PocketFlow does not change it. Tap "Reset to automatic" to let PocketFlow calculate it again.', 'Anda menetapkan jumlah ini sendiri, jadi PocketFlow tidak mengubahnya. Tekan "Kembali ke automatik" supaya PocketFlow mengiranya semula.');
+  String get budgetIsManualInfo => _t('You set this amount yourself, so SemSaver does not change it. Tap "Reset to automatic" to let SemSaver calculate it again.', 'Anda menetapkan jumlah ini sendiri, jadi SemSaver tidak mengubahnya. Tekan "Kembali ke automatik" supaya SemSaver mengiranya semula.');
   String get allCategoriesHaveBudget => _t('All categories already have a budget', 'Semua kategori sudah ada bajet');
   String get selectCategory => _t('Select category', 'Pilih kategori');
   String get monthlyLimit => _t('Monthly limit', 'Had bulanan');
@@ -77,7 +77,7 @@ mixin _BudgetStrings on _StringsBase {
   // ---- savings_target_card.dart ----
   String get monthlySavings => _t('Monthly savings', 'Simpanan bulanan');
   String get change => _t('Change', 'Tukar');
-  String get addAllowanceForSavings => _t('Add your allowance or semester plan so PocketFlow can plan your savings.', 'Tambah elaun atau pelan semester supaya PocketFlow boleh merancang simpanan anda.');
+  String get addAllowanceForSavings => _t('Add your allowance or semester plan so SemSaver can plan your savings.', 'Tambah elaun atau pelan semester supaya SemSaver boleh merancang simpanan anda.');
   String amountPerMonth(String amount) => _t('$amount a month', '$amount sebulan');
   String get yourTarget => _t('Your target', 'Sasaran anda');
   String get suggested => _t('Suggested', 'Dicadangkan');
@@ -93,7 +93,7 @@ mixin _BudgetStrings on _StringsBase {
   String get savedFormula => _t('Saved = money per month − expenses you recorded (fees left out).', 'Disimpan = wang sebulan − perbelanjaan yang direkod (yuran tidak dikira).');
 
   // ---- savings_target_sheet.dart ----
-  String get willSuggestSavings => _t('PocketFlow will suggest your monthly savings.', 'PocketFlow akan mencadangkan simpanan bulanan anda.');
+  String get willSuggestSavings => _t('SemSaver will suggest your monthly savings.', 'SemSaver akan mencadangkan simpanan bulanan anda.');
   String savingsTargetSet(String amount) => _t('Savings target set to $amount a month.', 'Sasaran simpanan ditetapkan kepada $amount sebulan.');
   String get monthlySavingsTarget => _t('Monthly savings target', 'Sasaran simpanan bulanan');
   String moneyPerMonth(String amount) => _t('Money per month: $amount', 'Wang sebulan: $amount');
@@ -105,7 +105,7 @@ mixin _BudgetStrings on _StringsBase {
   String goodLeftForSpending(String amount) => _t('Good. About $amount a month is left for spending.', 'Bagus. Lebih kurang $amount sebulan tinggal untuk belanja.');
   String get saveMyTarget => _t('Save my target', 'Simpan sasaran saya');
   String get saveAnyway => _t('Save anyway', 'Simpan juga');
-  String followSuggestion(String amount) => _t('Follow PocketFlow\'s suggestion ($amount)', 'Ikut cadangan PocketFlow ($amount)');
+  String followSuggestion(String amount) => _t('Follow SemSaver\'s suggestion ($amount)', 'Ikut cadangan SemSaver ($amount)');
 
   // ---- reports_screen.dart ----
   String get incomeMinusExpenses => _t('Income minus expenses', 'Pendapatan tolak belanja');

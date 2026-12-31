@@ -76,7 +76,7 @@ mixin _SystemStrings on _StringsBase {
 
   // ---- reminder_planner.dart ----
   String get rDailyTitle => _t('Did you spend anything today?', 'Ada berbelanja hari ini?');
-  String get rDailyBody => _t('Take 10 seconds to record today\'s spending in PocketFlow.', 'Ambil 10 saat untuk merekod perbelanjaan hari ini dalam PocketFlow.');
+  String get rDailyBody => _t('Take 10 seconds to record today\'s spending in SemSaver.', 'Ambil 10 saat untuk merekod perbelanjaan hari ini dalam SemSaver.');
   String rTomorrow(String title) => _t('Tomorrow: $title', 'Esok: $title');
   String rRecordedTomorrow(bool expense, String amount) => _t('${expense ? 'Expense' : 'Income'} of $amount will be recorded tomorrow.', '${expense ? 'Perbelanjaan' : 'Pendapatan'} $amount akan direkod esok.');
   String rGoalTomorrow(String goal) => _t('$goal: target date is tomorrow', '$goal: tarikh sasaran esok');
@@ -111,5 +111,5 @@ mixin _SystemStrings on _StringsBase {
 
   // ---- local_notification_service.dart ----
   String get testNotificationTitle => _t('Notifications are working', 'Notifikasi berfungsi');
-  String get testNotificationBody => _t('PocketFlow will remind you about your budget here.', 'PocketFlow akan mengingatkan anda tentang bajet di sini.');
+  String get testNotificationBody => _t('SemSaver will remind you about your budget here.', 'SemSaver akan mengingatkan anda tentang bajet di sini.');
 }

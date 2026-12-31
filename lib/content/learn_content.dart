@@ -82,9 +82,9 @@ const List<LearnTopic> learnTopics = [
         ],
       ),
       LearnSection(
-        heading: 'Dalam PocketFlow',
+        heading: 'Dalam SemSaver',
         paragraphs: [
-          'Tetapkan had bulanan di tab Budget. PocketFlow akan memberi amaran apabila perbelanjaan mencecah '
+          'Tetapkan had bulanan di tab Budget. SemSaver akan memberi amaran apabila perbelanjaan mencecah '
               '80% dan 100% had yang anda tetapkan.',
         ],
       ),
@@ -278,7 +278,7 @@ const List<LearnTopic> learnTopics = [
         ],
       ),
       LearnSection(
-        heading: 'Dalam PocketFlow',
+        heading: 'Dalam SemSaver',
         paragraphs: [
           'Rekod PTPTN sebagai Allowance dan cipta pelan semester. Semester Overview akan menunjukkan '
               'berapa yang boleh dibelanjakan setiap hari supaya wang cukup sehingga hujung semester.',
@@ -383,7 +383,7 @@ const List<LearnTopic> learnTopics = [
         ],
       ),
       LearnSection(
-        heading: 'Dalam PocketFlow',
+        heading: 'Dalam SemSaver',
         paragraphs: [
           'Cipta Savings Goal bernama "Dana Kecemasan". Jika Survival Mode muncul di Home, itu tanda dana '
               'kecemasan semakin penting.',
@@ -487,7 +487,7 @@ const List<LearnTopic> learnTopics = [
         ],
       ),
       LearnSection(
-        heading: 'Dalam PocketFlow',
+        heading: 'Dalam SemSaver',
         paragraphs: [
           'Savings Goals mengira jumlah simpanan mingguan yang diperlukan berdasarkan tarikh sasaran anda.',
         ],
@@ -592,7 +592,7 @@ const List<LearnTopic> learnTopics = [
         ],
       ),
       LearnSection(
-        heading: 'Dalam PocketFlow',
+        heading: 'Dalam SemSaver',
         paragraphs: [
           'Kad Spending Insights di Home menunjukkan kumpulan perbelanjaan terbesar anda bulan ini. '
               'Mulakan penjimatan di situ.',
@@ -691,7 +691,7 @@ const List<LearnTopic> learnTopics = [
           'Gunakan hanya untuk keperluan yang sudah ada dalam bajet.',
           'Pastikan semua ansuran mampu dibayar daripada elaun akan datang.',
           'Jangan sekali-kali menggunakan BNPL untuk membayar hutang lain.',
-          'Rekod setiap ansuran sebagai rekod berulang (recurring) dalam PocketFlow supaya tidak terlepas.',
+          'Rekod setiap ansuran sebagai rekod berulang (recurring) dalam SemSaver supaya tidak terlepas.',
         ],
       ),
       LearnSection(

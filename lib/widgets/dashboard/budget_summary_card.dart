@@ -34,7 +34,7 @@ class BudgetSummaryCard extends StatelessWidget {
         child: EmptyStateContent(
           icon: Icons.tune,
           title: 'No budget yet',
-          message: 'Add your allowance or semester plan and PocketFlow will set your monthly budget '
+          message: 'Add your allowance or semester plan and SemSaver will set your monthly budget '
               'automatically, or set one yourself.',
           buttonLabel: 'Open Budget',
           onPressed: onOpen,

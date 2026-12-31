@@ -199,7 +199,7 @@ class DashboardProvider extends ChangeNotifier {
     try {
       await step();
     } catch (e) {
-      debugPrint('[PocketFlow] $label failed: $e');
+      debugPrint('[SemSaver] $label failed: $e');
     }
   }
 
@@ -839,7 +839,7 @@ class DashboardProvider extends ChangeNotifier {
     await refresh();
   }
 
-  /// Lets PocketFlow manage this budget again (amount updated on reload).
+  /// Lets SemSaver manage this budget again (amount updated on reload).
   Future<void> resetBudgetToAuto(String id) async {
     await _budgets.setAuto(id, true);
     await refresh();
@@ -851,7 +851,7 @@ class DashboardProvider extends ChangeNotifier {
     await refresh();
   }
 
-  /// Monthly savings target; null = follow PocketFlow's suggestion.
+  /// Monthly savings target; null = follow SemSaver's suggestion.
   Future<void> setSavingsTarget(int? cents) async {
     await _profiles.setSavingsTarget(cents);
     await refresh();

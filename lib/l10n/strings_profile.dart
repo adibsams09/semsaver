@@ -4,7 +4,7 @@ part of 'app_strings.dart';
 mixin _ProfileStrings on _StringsBase {
 
   // ---- profile_screen.dart ----
-  String get allDataDeleted => _t('All your data was deleted. You can set up PocketFlow again from Home.', 'Semua data anda telah dipadam. Anda boleh sediakan PocketFlow semula dari Utama.');
+  String get allDataDeleted => _t('All your data was deleted. You can set up SemSaver again from Home.', 'Semua data anda telah dipadam. Anda boleh sediakan SemSaver semula dari Utama.');
   String get logOutQ => _t('Log out?', 'Log keluar?');
   String get logOutMessage => _t('You will need to log in again to see your budget.', 'Anda perlu log masuk semula untuk melihat bajet anda.');
   String get logOut => _t('Log out', 'Log keluar');
@@ -33,7 +33,7 @@ mixin _ProfileStrings on _StringsBase {
   String get sectionMoney => _t('Money', 'Kewangan');
   String get sectionSettings => _t('Settings', 'Tetapan');
   String get semesterSub => _t('Plan and semester balance', 'Pelan dan baki semester');
-  String get completeAcademicProfile => _t('Complete your academic profile so PocketFlow can plan around your semester.', 'Lengkapkan profil akademik anda supaya PocketFlow boleh merancang mengikut semester anda.');
+  String get completeAcademicProfile => _t('Complete your academic profile so SemSaver can plan around your semester.', 'Lengkapkan profil akademik anda supaya SemSaver boleh merancang mengikut semester anda.');
 
   // ---- edit_profile_screen.dart ----
   String get profileUpdated => _t('Profile updated.', 'Profil dikemas kini.');
@@ -50,9 +50,9 @@ mixin _ProfileStrings on _StringsBase {
   String get deleteEverything => _t('Delete everything', 'Padam semuanya');
 
   // ---- notification_settings_screen.dart ----
-  String get notificationsBlocked => _t('Notifications are blocked. Allow them in Android Settings → Apps → PocketFlow → Notifications.', 'Notifikasi disekat. Benarkan di Tetapan Android → Apl → PocketFlow → Pemberitahuan.');
+  String get notificationsBlocked => _t('Notifications are blocked. Allow them in Android Settings → Apps → SemSaver → Notifications.', 'Notifikasi disekat. Benarkan di Tetapan Android → Apl → SemSaver → Pemberitahuan.');
   String get allowNotificationsFirst => _t('Allow notifications first (switch above).', 'Benarkan notifikasi dahulu (suis di atas).');
-  String get androidBlocking => _t('Android is blocking PocketFlow notifications. Turn them on in Android Settings → Apps → PocketFlow → Notifications. In-app alerts (the bell on Home) still work.', 'Android menyekat notifikasi PocketFlow. Hidupkan di Tetapan Android → Apl → PocketFlow → Pemberitahuan. Amaran dalam app (loceng di Utama) masih berfungsi.');
+  String get androidBlocking => _t('Android is blocking SemSaver notifications. Turn them on in Android Settings → Apps → SemSaver → Notifications. In-app alerts (the bell on Home) still work.', 'Android menyekat notifikasi SemSaver. Hidupkan di Tetapan Android → Apl → SemSaver → Pemberitahuan. Amaran dalam app (loceng di Utama) masih berfungsi.');
   String get showNotificationsOnPhone => _t('Show notifications on my phone', 'Tunjuk notifikasi pada telefon saya');
   String get showNotificationsSub => _t('Budget alerts, low allowance and upcoming payments', 'Amaran bajet, elaun rendah dan bayaran akan datang');
   String get dailyReminder => _t('Daily spending reminder', 'Peringatan belanja harian');
@@ -89,7 +89,7 @@ mixin _ProfileStrings on _StringsBase {
   String get recurringDeleted => _t('Recurring transaction deleted.', 'Transaksi berulang dipadam.');
   String get editRecurring => _t('Edit recurring', 'Edit item berulang');
   String get newRecurring => _t('New recurring transaction', 'Transaksi berulang baharu');
-  String get recurringFormInfo => _t('For money that comes or goes on a fixed schedule, such as rent, a phone plan or a weekly allowance. PocketFlow records it automatically on each date.', 'Untuk wang yang masuk atau keluar mengikut jadual tetap, seperti sewa, pelan telefon atau elaun mingguan. PocketFlow merekodnya secara automatik pada setiap tarikh.');
+  String get recurringFormInfo => _t('For money that comes or goes on a fixed schedule, such as rent, a phone plan or a weekly allowance. SemSaver records it automatically on each date.', 'Untuk wang yang masuk atau keluar mengikut jadual tetap, seperti sewa, pelan telefon atau elaun mingguan. SemSaver merekodnya secara automatik pada setiap tarikh.');
   String get typeLabel => _t('Type', 'Jenis');
   String get amount => _t('Amount', 'Jumlah');
   String get houseRentExample => _t('e.g. House rent (optional)', 'cth. Sewa rumah (pilihan)');
@@ -145,16 +145,16 @@ mixin _ProfileStrings on _StringsBase {
   // ---- privacy_security_screen.dart ----
   String get currentPasswordIncorrect => _t('Your current password is incorrect.', 'Kata laluan semasa anda salah.');
   String get yourData => _t('Your data', 'Data anda');
-  String get whatStoredTitle => _t('What PocketFlow stores', 'Apa yang PocketFlow simpan');
+  String get whatStoredTitle => _t('What SemSaver stores', 'Apa yang SemSaver simpan');
   String get whatStoredText => _t('Your account email, your student profile (name, university, programme, year, semester), your profile photo if you add one, your money records (transactions, allowances, semester plan, budgets, savings, recurring and shared expenses), notifications and quiz results.', 'E-mel akaun, profil pelajar anda (nama, universiti, program, tahun, semester), gambar profil jika anda menambahnya, rekod kewangan anda (transaksi, elaun, pelan semester, bajet, simpanan, perbelanjaan berulang dan dikongsi), notifikasi dan keputusan kuiz.');
   String get yourPasswordTitle => _t('Your password', 'Kata laluan anda');
-  String get yourPasswordText => _t('Handled by Supabase Authentication and stored only as a secure hash. PocketFlow never stores or sees your password in plain text.', 'Diuruskan oleh Supabase Authentication dan disimpan hanya sebagai hash yang selamat. PocketFlow tidak pernah menyimpan atau melihat kata laluan anda dalam teks biasa.');
+  String get yourPasswordText => _t('Handled by Supabase Authentication and stored only as a secure hash. SemSaver never stores or sees your password in plain text.', 'Diuruskan oleh Supabase Authentication dan disimpan hanya sebagai hash yang selamat. SemSaver tidak pernah menyimpan atau melihat kata laluan anda dalam teks biasa.');
   String get whoCanSeeTitle => _t('Who can see it', 'Siapa boleh melihatnya');
   String get whoCanSeeText => _t('Only you. Every table is protected by Row Level Security, so other students cannot read or change your records. The project developer can access the database for maintenance and testing.', 'Hanya anda. Setiap jadual dilindungi oleh Row Level Security, jadi pelajar lain tidak boleh membaca atau mengubah rekod anda. Pembangun projek boleh mengakses pangkalan data untuk penyelenggaraan dan pengujian.');
   String get onThisPhoneTitle => _t('On this phone', 'Pada telefon ini');
   String get onThisPhoneText => _t('Your login session, your language and the reminders you turned on. Your login session and reminders are removed when you log out.', 'Sesi log masuk, bahasa pilihan dan peringatan yang anda hidupkan. Sesi log masuk dan peringatan dibuang apabila anda log keluar.');
   String get howUsedTitle => _t('How it is used', 'Bagaimana ia digunakan');
-  String get howUsedText => _t('Only to run PocketFlow\'s features. Your data is not sold or shared with advertisers. PocketFlow is a university final year project.', 'Hanya untuk menjalankan ciri PocketFlow. Data anda tidak dijual atau dikongsi dengan pengiklan. PocketFlow ialah projek tahun akhir universiti.');
+  String get howUsedText => _t('Only to run SemSaver\'s features. Your data is not sold or shared with advertisers. SemSaver is a university final year project.', 'Hanya untuk menjalankan ciri SemSaver. Data anda tidak dijual atau dikongsi dengan pengiklan. SemSaver ialah projek tahun akhir universiti.');
   String get yourChoicesTitle => _t('Your choices', 'Pilihan anda');
   String get yourChoicesText => _t('Reset all your data from the Profile page (account kept), or delete your account below (everything removed).', 'Set semula semua data anda dari halaman Profil (akaun dikekalkan), atau padam akaun anda di bawah (semuanya dibuang).');
   String get changePasswordSub => _t('Change the password you use to log in.', 'Tukar kata laluan yang anda gunakan untuk log masuk.');
@@ -168,7 +168,7 @@ mixin _ProfileStrings on _StringsBase {
   String get confirmNewPassword => _t('Confirm new password', 'Sahkan kata laluan baharu');
   String get saveNewPassword => _t('Save new password', 'Simpan kata laluan baharu');
   String get deleteYourAccountQ => _t('Delete your account?', 'Padam akaun anda?');
-  String get deleteAccountWarning => _t('Your account, student profile and all your records will be permanently deleted. You will need to register again to use PocketFlow.', 'Akaun, profil pelajar dan semua rekod anda akan dipadam secara kekal. Anda perlu mendaftar semula untuk menggunakan PocketFlow.');
+  String get deleteAccountWarning => _t('Your account, student profile and all your records will be permanently deleted. You will need to register again to use SemSaver.', 'Akaun, profil pelajar dan semua rekod anda akan dipadam secara kekal. Anda perlu mendaftar semula untuk menggunakan SemSaver.');
 
   // ---- learn_screen.dart ----
   String get financialLiteracy => _t('Financial Literacy', 'Literasi Kewangan');
@@ -187,7 +187,7 @@ mixin _ProfileStrings on _StringsBase {
   String takeQuiz(int n) => _t('Take the quiz ($n questions)', 'Jawab kuiz ($n soalan)');
   String get retakeQuiz => _t('Retake the quiz', 'Jawab semula kuiz');
   String get keyPoints => _t('Key points', 'Isi penting');
-  String get generalTip => _t('General practical tip from PocketFlow.', 'Tip praktikal umum daripada PocketFlow.');
+  String get generalTip => _t('General practical tip from SemSaver.', 'Tip praktikal umum daripada SemSaver.');
   String get sourcesTapToCopy => _t('Sources (tap to copy the link)', 'Sumber (tekan untuk salin pautan)');
   String linkCopied(String url) => _t('Link copied: $url', 'Pautan disalin: $url');
   String get infoCheckedOn => _t('Information checked on 1 December 2026. Rules can change, please refer to the official sources.', 'Maklumat disemak pada 1 Disember 2026. Peraturan boleh berubah, sila rujuk sumber rasmi.');

@@ -29,7 +29,7 @@ Sumber: [Supabase — Send emails with custom SMTP](https://supabase.com/docs/gu
 
 1. Log masuk akaun Gmail projek → <https://myaccount.google.com/security>.
 2. Hidupkan **2-Step Verification** (wajib — tanpa ini halaman App passwords tidak muncul).
-3. Buka <https://myaccount.google.com/apppasswords> → isi nama (cth. `Supabase PocketFlow`) → **Create**.
+3. Buka <https://myaccount.google.com/apppasswords> → isi nama (cth. `Supabase SemSaver`) → **Create**.
 4. Salin kata laluan **16 aksara** yang dipaparkan. **Jangan** simpan dalam kod, `env.json`, Git atau
    screenshot. Jika terdedah: buang di halaman App passwords dan cipta yang baharu.
    (Nota: Google membatalkan semua App Password apabila kata laluan akaun Google ditukar.)
@@ -50,7 +50,7 @@ Supabase Dashboard → projek anda → **Authentication → Emails → SMTP Sett
 | Medan | Gmail (A) |
 |---|---|
 | Sender email address | alamat Gmail projek |
-| Sender name | `PocketFlow` |
+| Sender name | `SemSaver` |
 | Host | `smtp.gmail.com` |
 | Port number | `587` (atau `465`) |
 | Minimum interval per user | `60` (lalai) |
@@ -66,12 +66,12 @@ Klik **Save changes**. Selepas custom SMTP dihidupkan, had lalai ialah **30 emai
 
 **Authentication → Emails → Templates → Reset password**
 
-- **Subject:** `Your PocketFlow password reset code`
+- **Subject:** `Your SemSaver password reset code`
 - **Body** (salin semua):
 
 ```html
-<h2>Reset your PocketFlow password</h2>
-<p>Use this code in the PocketFlow app to set a new password:</p>
+<h2>Reset your SemSaver password</h2>
+<p>Use this code in the SemSaver app to set a new password:</p>
 <p style="font-size:28px;font-weight:bold;letter-spacing:4px">{{ .Token }}</p>
 <p>The code expires after a short time. If you did not ask to reset your password, you can ignore this email.</p>
 ```
@@ -86,7 +86,7 @@ Klik **Save changes**. Selepas custom SMTP dihidupkan, had lalai ialah **30 emai
 ## Langkah 4 — Uji
 
 1. Dalam aplikasi: **Log in → Forgot password?** → masukkan email akaun ujian (bukan Gmail projek).
-2. Email "Your PocketFlow password reset code" sepatutnya sampai dalam beberapa minit. Semak folder **Spam**.
+2. Email "Your SemSaver password reset code" sepatutnya sampai dalam beberapa minit. Semak folder **Spam**.
 3. Masukkan kod + kata laluan baharu → log masuk dengan kata laluan baharu.
 
 **Jika email tidak sampai**

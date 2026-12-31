@@ -24,7 +24,7 @@ mixin _SemesterStrings on _StringsBase {
   String get tuitionFees => _t('Tuition fees', 'Yuran pengajian');
   String get accommodationFees => _t('College / hostel / rental fees', 'Yuran kolej / asrama / sewa');
   String get monthlyBills => _t('Monthly bills', 'Bil bulanan');
-  String get monthlyBillsSub => _t('Optional. Amount per month; PocketFlow multiplies it by the semester length.', 'Pilihan. Jumlah sebulan; PocketFlow mendarabkannya dengan tempoh semester.');
+  String get monthlyBillsSub => _t('Optional. Amount per month; SemSaver multiplies it by the semester length.', 'Pilihan. Jumlah sebulan; SemSaver mendarabkannya dengan tempoh semester.');
   String get internetWifi => _t('Internet / WiFi', 'Internet / WiFi');
   String get waterElectricity => _t('Water & electricity', 'Air & elektrik');
   String get phoneData => _t('Phone / mobile data', 'Telefon / data mudah alih');
@@ -33,7 +33,7 @@ mixin _SemesterStrings on _StringsBase {
   String get emergencySavingsSemester => _t('Emergency savings (whole semester)', 'Simpanan kecemasan (seluruh semester)');
   String get saveSemesterPlan => _t('Save semester plan', 'Simpan pelan semester');
   String get chooseDatesForBudget => _t('Choose the start and end dates to see your daily budget.', 'Pilih tarikh mula dan tamat untuk melihat bajet harian anda.');
-  String get addAllowanceForPlan => _t('Add your Allowance in Profile → Allowance (family money, PTPTN or scholarship) so PocketFlow can spread it across the semester and show your daily budget.', 'Tambah Elaun anda di Profil → Elaun (wang keluarga, PTPTN atau biasiswa) supaya PocketFlow boleh mengagihkannya sepanjang semester dan menunjukkan bajet harian anda.');
+  String get addAllowanceForPlan => _t('Add your Allowance in Profile → Allowance (family money, PTPTN or scholarship) so SemSaver can spread it across the semester and show your daily budget.', 'Tambah Elaun anda di Profil → Elaun (wang keluarga, PTPTN atau biasiswa) supaya SemSaver boleh mengagihkannya sepanjang semester dan menunjukkan bajet harian anda.');
   String allowanceForDays(int days) => _t('Your allowance for $days days', 'Elaun anda untuk $days hari');
   String get moneyInPlan => _t('Money in this plan', 'Wang dalam pelan ini');
   String get monthlyBillsTimesSemester => _t('Monthly bills × semester', 'Bil bulanan × semester');
@@ -75,11 +75,11 @@ mixin _SemesterStrings on _StringsBase {
   String get optionalPerMonth => _t('Optional. Amount per month.', 'Pilihan. Jumlah sebulan.');
   String get skipForNow => _t('Skip for now', 'Langkau dahulu');
   String get setBudgetAutomatically => _t('Set my budget automatically', 'Tetapkan bajet saya secara automatik');
-  String get autoBudgetRecommended => _t('Recommended. PocketFlow calculates your monthly budget from your allowance and semester plan, takes out savings for your goals, and updates it every month.', 'Disyorkan. PocketFlow mengira bajet bulanan anda daripada elaun dan pelan semester, mengasingkan simpanan untuk matlamat anda, dan mengemas kininya setiap bulan.');
+  String get autoBudgetRecommended => _t('Recommended. SemSaver calculates your monthly budget from your allowance and semester plan, takes out savings for your goals, and updates it every month.', 'Disyorkan. SemSaver mengira bajet bulanan anda daripada elaun dan pelan semester, mengasingkan simpanan untuk matlamat anda, dan mengemas kininya setiap bulan.');
   String get budgetThisMonth => _t('Your budget this month', 'Bajet anda bulan ini');
   String afterSaving(String amount) => _t('After saving $amount (suggested).', 'Selepas menyimpan $amount (dicadangkan).');
   String get changeTargetLater => _t('You can change your savings target and any category later on the Budget tab.', 'Anda boleh menukar sasaran simpanan dan mana-mana kategori kemudian di tab Bajet.');
-  String get wizardBudgetNeedsData => _t('Add your allowance or semester plan in the previous steps so PocketFlow can set your budget. You can also do this later.', 'Tambah elaun atau pelan semester dalam langkah sebelum ini supaya PocketFlow boleh menetapkan bajet anda. Anda juga boleh buat kemudian.');
+  String get wizardBudgetNeedsData => _t('Add your allowance or semester plan in the previous steps so SemSaver can set your budget. You can also do this later.', 'Tambah elaun atau pelan semester dalam langkah sebelum ini supaya SemSaver boleh menetapkan bajet anda. Anda juga boleh buat kemudian.');
   String get spendingMoneyPerMonth => _t('Spending money per month', 'Wang belanja sebulan');
   String get enterSpendingOrLater => _t('Enter your spending money per month, or leave it empty to set budgets later.', 'Masukkan wang belanja sebulan, atau biarkan kosong untuk tetapkan bajet kemudian.');
   String get finish => _t('Finish', 'Selesai');

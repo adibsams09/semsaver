@@ -1,5 +1,5 @@
 name: mybudget_flutter
-description: "PocketFlow — budgeting and expense tracker for university students in Malaysia."
+description: "SemSaver — budgeting and expense tracker for university students in Malaysia."
 publish_to: 'none'
 version: 1.0.0+1
 
@@ -35,6 +35,9 @@ dev_dependencies:
 
 flutter:
   uses-material-design: true
+
+  assets:
+    - assets/images/meta_logo.png
 
   # Fonts for the dark "D" theme (free, SIL Open Font License, Google Fonts).
   # Download the files into assets/fonts with exactly these names.

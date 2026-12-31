@@ -6,7 +6,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 import '../utils/date_utils.dart';
 import 'app_strings.dart';
 
-/// The two languages of PocketFlow.
+/// The two languages of SemSaver.
 enum AppLanguage {
   en('en', 'English'),
   ms('ms', 'Bahasa Melayu');
@@ -47,7 +47,7 @@ class LanguageProvider extends ChangeNotifier {
       final prefs = await SharedPreferences.getInstance();
       saved = prefs.getString(storageKey);
     } catch (e) {
-      debugPrint('[PocketFlow] Could not read the saved language: $e');
+      debugPrint('[SemSaver] Could not read the saved language: $e');
     }
     final language =
         saved == null ? AppLanguage.fromDevice(PlatformDispatcher.instance.locale) : AppLanguage.fromCode(saved);
@@ -64,7 +64,7 @@ class LanguageProvider extends ChangeNotifier {
       await prefs.setString(storageKey, language.code);
     } catch (e) {
       // Not critical: the app still switches now, it just will not remember.
-      debugPrint('[PocketFlow] Could not save the language: $e');
+      debugPrint('[SemSaver] Could not save the language: $e');
     }
   }
 

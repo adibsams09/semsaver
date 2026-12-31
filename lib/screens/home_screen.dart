@@ -15,7 +15,7 @@ import '../widgets/dashboard/semester_ring_hero.dart';
 import '../widgets/dashboard/survival_mode_banner.dart';
 import '../widgets/design_a.dart';
 import '../widgets/form_fields.dart';
-import '../widgets/pocketflow_logo.dart';
+import '../widgets/semsaver_logo.dart';
 import '../widgets/profile_avatar.dart';
 import 'article_screen.dart';
 import 'notifications_screen.dart';
@@ -296,7 +296,7 @@ class _SetupCard extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          const PocketFlowLogo(size: 56),
+          const SemSaverLogo(size: 56),
           const SizedBox(height: 14),
           Text(context.s.setupTitle,
               style: const TextStyle(fontSize: AppText.section, fontWeight: FontWeight.w700, color: AppColors.ink)),
